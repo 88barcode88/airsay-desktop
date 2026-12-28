@@ -14,7 +14,7 @@ Ve verzích 0.4.0 a 0.4.1 se aplikace jmenovala Vosio Type, do verze 0.3.6 Local
 
 ## Stáhnout aplikaci
 
-Aktuální verze **[0.5.1](https://github.com/88barcode88/Vosio_Type/releases/tag/v0.5.1)**: [Windows instalátor](https://github.com/88barcode88/Vosio_Type/releases/download/v0.5.1/Airsay-Setup-0.5.1-x64.exe) · [Windows Portable](https://github.com/88barcode88/Vosio_Type/releases/download/v0.5.1/Airsay-Portable-0.5.1-x64.exe) · [Mac DMG](https://github.com/88barcode88/Vosio_Type/releases/download/v0.5.1/Airsay-0.5.1-arm64.dmg) · [Linux deb](https://github.com/88barcode88/Vosio_Type/releases/download/v0.5.1/Airsay-0.5.1-linux-amd64.deb) · [Linux AppImage](https://github.com/88barcode88/Vosio_Type/releases/download/v0.5.1/Airsay-0.5.1-linux-x86_64.AppImage). Všechny soubory najdeš v **[Releases](../../releases)**. **Nestahuj** zelené tlačítko `Code -> Download ZIP` - to je jen pro vývojáře.
+Aktuální verze **[0.5.1](https://github.com/88barcode88/airsay-desktop/releases/tag/v0.5.1)**: [Windows instalátor](https://github.com/88barcode88/airsay-desktop/releases/download/v0.5.1/Airsay-Setup-0.5.1-x64.exe) · [Windows Portable](https://github.com/88barcode88/airsay-desktop/releases/download/v0.5.1/Airsay-Portable-0.5.1-x64.exe) · [Mac DMG](https://github.com/88barcode88/airsay-desktop/releases/download/v0.5.1/Airsay-0.5.1-arm64.dmg) · [Linux deb](https://github.com/88barcode88/airsay-desktop/releases/download/v0.5.1/Airsay-0.5.1-linux-amd64.deb) · [Linux AppImage](https://github.com/88barcode88/airsay-desktop/releases/download/v0.5.1/Airsay-0.5.1-linux-x86_64.AppImage). Všechny soubory najdeš v **[Releases](../../releases)**. **Nestahuj** zelené tlačítko `Code -> Download ZIP` - to je jen pro vývojáře.
 
 ### Windows
 
@@ -64,7 +64,7 @@ The app was called Vosio Type in versions 0.4.0 and 0.4.1, and Local Sonix up to
 
 ## Download The App
 
-Current version **[0.5.1](https://github.com/88barcode88/Vosio_Type/releases/tag/v0.5.1)**: [Windows installer](https://github.com/88barcode88/Vosio_Type/releases/download/v0.5.1/Airsay-Setup-0.5.1-x64.exe) · [Windows Portable](https://github.com/88barcode88/Vosio_Type/releases/download/v0.5.1/Airsay-Portable-0.5.1-x64.exe) · [Mac DMG](https://github.com/88barcode88/Vosio_Type/releases/download/v0.5.1/Airsay-0.5.1-arm64.dmg) · [Linux deb](https://github.com/88barcode88/Vosio_Type/releases/download/v0.5.1/Airsay-0.5.1-linux-amd64.deb) · [Linux AppImage](https://github.com/88barcode88/Vosio_Type/releases/download/v0.5.1/Airsay-0.5.1-linux-x86_64.AppImage). All files are available in **[Releases](../../releases)**. Do **not** use the green `Code -> Download ZIP` button - that is only for developers.
+Current version **[0.5.1](https://github.com/88barcode88/airsay-desktop/releases/tag/v0.5.1)**: [Windows installer](https://github.com/88barcode88/airsay-desktop/releases/download/v0.5.1/Airsay-Setup-0.5.1-x64.exe) · [Windows Portable](https://github.com/88barcode88/airsay-desktop/releases/download/v0.5.1/Airsay-Portable-0.5.1-x64.exe) · [Mac DMG](https://github.com/88barcode88/airsay-desktop/releases/download/v0.5.1/Airsay-0.5.1-arm64.dmg) · [Linux deb](https://github.com/88barcode88/airsay-desktop/releases/download/v0.5.1/Airsay-0.5.1-linux-amd64.deb) · [Linux AppImage](https://github.com/88barcode88/airsay-desktop/releases/download/v0.5.1/Airsay-0.5.1-linux-x86_64.AppImage). All files are available in **[Releases](../../releases)**. Do **not** use the green `Code -> Download ZIP` button - that is only for developers.
 
 ### Windows
 
