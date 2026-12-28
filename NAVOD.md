@@ -147,6 +147,7 @@ Tak se aplikace jmenovala do verze 0.3.6. Postup je stejný jako při [přechodu
 - **EU klíč nefunguje:** ověř potvrzenou aktivaci od podpory a klíč z EU projektu. Pokud požaduješ EU, nepřepínej kvůli chybě na globální region.
 - **AI úprava nefunguje:** zkontroluj klíč právě vybraného poskytovatele, dostupnost modelu a limity jeho API. Soniox klíč nenahrazuje OpenAI/Mistral klíč.
 - **Zkratka nereaguje:** nastav jinou kombinaci, kterou nepoužívá systém nebo jiná aplikace.
+- **Mac se po aktualizaci ptá na klíčenku:** u položky `local-sonix Safe Storage` zadej heslo ke svému účtu na Macu a zvol "Vždy povolit". Aplikace na odpověď čeká a bez povolení nepřečte uložené API klíče.
 - **Mac nevkládá text:** povol Airsay v systémovém nastavení **Soukromí a zabezpečení → Zpřístupnění**. Pro nahrávání zkontroluj také **Mikrofon**. Text můžeš vložit ručně ze schránky.
 - **Whisper není připraven:** na Windows a Linuxu zkontroluj stažení runtime i vybraného modelu; první načtení většího modelu může trvat déle. Podrobnosti jsou v diagnostice v Nastavení.
 

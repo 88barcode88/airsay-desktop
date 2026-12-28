@@ -147,6 +147,7 @@ That was the name up to version 0.3.6. The steps are the same as when [moving fr
 - **EU key fails:** confirm support enabled regional access and that the key belongs to an EU project. If EU processing is required, do not switch to the global region as a workaround.
 - **AI cleanup fails:** check the selected provider's key, model availability and API limits. A Soniox key does not replace an OpenAI/Mistral key.
 - **Hotkey does nothing:** choose another combination not reserved by the system or another app.
+- **Mac asks about the keychain after an update:** for `local-sonix Safe Storage`, enter your Mac account password and choose "Always Allow". The app waits for your answer and cannot read your saved API keys without it.
 - **Mac cannot paste:** allow Airsay in system **Privacy & Security → Accessibility**. Also check **Microphone** permission for recording. Manual clipboard paste remains available.
 - **Whisper is not ready:** on Windows and Linux, check both runtime and selected-model downloads. Loading a large model for the first time can take longer; see diagnostics in Settings.
 
