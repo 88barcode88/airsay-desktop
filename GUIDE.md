@@ -1,4 +1,4 @@
-# Airsay - user guide and settings
+# Airsay Desktop - user guide and settings
 
 [Back to downloads](README.md#english) | [Český návod](NAVOD.md)
 
@@ -24,7 +24,7 @@ Create keys in your own provider accounts. Available credit, plans and API limit
 1. Sign up or sign in at [Soniox Console](https://console.soniox.com).
 2. If you need EU processing, complete the next section first.
 3. Create a project and its API key. Check available credit and billing in your account.
-4. Paste the key into **Soniox API key** in Airsay and click **Save Soniox key**.
+4. Paste the key into **Soniox API key** in Airsay Desktop and click **Save Soniox key**.
 5. Set **Soniox region** to match the project that owns the key. Select **EU** for an EU project.
 6. Try a short realtime transcription.
 
@@ -39,7 +39,7 @@ Subject: Enable EU data residency for my account
 
 Hello Soniox support,
 I would like to enable EU data residency for my account: [account email].
-I use Airsay for real-time speech transcription and need audio and
+I use Airsay Desktop for real-time speech transcription and need audio and
 transcripts to be processed and stored in the EU.
 Please enable access to EU projects and let me know when I can create
 an EU project and its API key.
@@ -48,7 +48,7 @@ Thank you.
 
 2. Wait for support to confirm activation.
 3. Create a **new project in the EU region** in Soniox Console, then create its API key.
-4. Save that key in Airsay and select **Soniox region → EU**. Do not reuse a key from another region.
+4. Save that key in Airsay Desktop and select **Soniox region → EU**. Do not reuse a key from another region.
 5. Test a short transcription to check the key/region combination. Verify the project region in the console; successful transcription alone does not prove EU configuration.
 
 The standard global Soniox endpoint processes data in the **United States**. The app selects EU endpoints when you choose EU. Soniox states that a regional project's audio and transcripts remain in that region; account information, usage statistics and billing data may be processed elsewhere. See [Soniox data residency](https://soniox.com/docs/data-residency).
@@ -60,7 +60,7 @@ The standard global Soniox endpoint processes data in the **United States**. The
 1. Sign in at [OpenAI Platform – API keys](https://platform.openai.com/api-keys).
 2. Select your project and create a new secret API key. Copy it when created and store it securely.
 3. Check API billing, available credit and account limits.
-4. Paste it into **OpenAI API key** in Airsay and click **Save OpenAI key**.
+4. Paste it into **OpenAI API key** in Airsay Desktop and click **Save OpenAI key**.
 5. Choose **OpenAI**, an available model and **AI transcription** mode for AI cleanup.
 
 See the [official OpenAI API quickstart](https://developers.openai.com/api/docs/quickstart).
@@ -70,7 +70,7 @@ See the [official OpenAI API quickstart](https://developers.openai.com/api/docs/
 1. Sign in at [Mistral Studio](https://console.mistral.ai).
 2. Open **API Keys → Create new key**, name the key and set its expiration.
 3. Copy it immediately; the full key is only shown once. Check your account plan and limits.
-4. Paste it into **Mistral API key** in Airsay and click **Save Mistral key**.
+4. Paste it into **Mistral API key** in Airsay Desktop and click **Save Mistral key**.
 5. Choose **Mistral**, an available model and **AI transcription** mode for AI cleanup.
 
 See the [official Mistral guide](https://docs.mistral.ai/getting-started/quickstarts/studio/activate-and-generate-api-key).
@@ -107,7 +107,7 @@ Settings has **Basics**, **Transcription** and **Output** tabs. Use the correspo
 | App language | Choose Czech, English or German for the interface. |
 | Hotkey | Start/stop recording outside the app window. Choose a combination not used by another program. |
 | Transcription source | Soniox cloud or local Whisper. Whisper shows text only after recording stops. |
-| Transcription language | Select the spoken language or automatic detection, independently of the interface language. |
+| Transcription language | Select one of 63 spoken languages or automatic detection, independently of the interface language. If you always speak the same language, select it directly. |
 | Soniox region and model | Match the region to the project/key. Choose a listed model; keep the default for initial setup. |
 | Wait after a speech pause | Longer waits may reduce premature sentence boundaries but increase delay. |
 | Filler words | Optionally filter filler words from the transcript. |
@@ -122,23 +122,32 @@ Settings has **Basics**, **Transcription** and **Output** tabs. Use the correspo
 
 ### Local Whisper On Windows And Linux
 
-Select local Whisper in Settings, manually download the **runtime** and **model**, and wait until both are ready. Downloads require internet; local transcription itself needs no API key. Models include `medium-q5_0` (about 539 MB), `large-v3-q5_0` (about 1.08 GB) and `large-v3` (about 3.1 GB). Larger models need more memory and may be slower.
+Select local Whisper in Settings, manually download the **runtime** and **model**, and wait until both are ready. Downloads require internet; local transcription itself needs no API key. Choose a model to suit your computer:
+
+| Model | Size | Use case |
+|-------|------|----------|
+| Small | 264 MB | Weaker computers and quick notes. Makes many mistakes in Czech. |
+| Medium | 539 MB | Slightly faster than Turbo, less accurate in Czech. |
+| **Turbo** | 874 MB | Recommended. In our Czech test it was as accurate as the larger models, but faster. |
+| Large v3 | 1.1 GB | Similar accuracy to Turbo, slower on the processor. |
+| Large v3 Full | 3.1 GB | Needs about 3.5 GB of free memory and adds only a little accuracy. |
+
+A model you selected earlier stays selected. You can change it in Settings at any time.
 
 The idle shutdown setting controls how long Whisper stays in memory between recordings. Shorter periods free memory sooner; longer periods can make subsequent transcription faster. You can delete the model in Settings.
 
 **The current Mac beta has no configured local Whisper runtime.** Use Soniox on Mac. Local Whisper followed by AI cleanup with a saved OpenAI/Mistral key is not fully offline: the finished text is sent to that provider.
 
-## Moving From Vosio Type
+## Moving From An Older Version
 
-Airsay is the new name of Vosio Type. Your settings, API keys, history and downloaded models stay in place because the app still uses the same `local-sonix` folder in your user profile.
+Airsay Desktop is the new name of the computer app. It was called Airsay in versions 0.5.0 and 0.5.1, Vosio Type before that, and Local Sonix up to 0.3.6. Your settings, API keys, history and downloaded models stay in place because the app still uses the same `local-sonix` folder in your user profile.
 
+- **Local Whisper:** after updating, download the **runtime** again in Settings. The downloaded model stays and is not downloaded again.
 - **Windows installer:** quit the old app from the notification area and run the new installer. It replaces the old version. If you pinned the app to the taskbar, pin it again.
 - **Windows Portable or ZIP:** quit the old version, start the new one and delete the old file.
-- **Mac:** quit the old app, drag Airsay to Applications and delete the old app. If macOS asks for access to `local-sonix Safe Storage` in the keychain, allow it so the app can read your saved API keys. If pasting stops working, allow Airsay in **Accessibility** again.
-
-## Moving From Local Sonix
-
-That was the name up to version 0.3.6. The steps are the same as when [moving from Vosio Type](#moving-from-vosio-type).
+- **Mac:** quit the old app, drag Airsay Desktop to Applications and delete the old app, otherwise both stay on the Mac. If macOS asks for access to `local-sonix Safe Storage` in the keychain, allow it so the app can read your saved API keys. If pasting stops working, allow Airsay Desktop in **Accessibility** again.
+- **Linux deb:** quit the app and install the new package. It replaces the old version. The `airsay` command stays the same.
+- **Linux AppImage:** the file has a new name. If you have a system shortcut with the path to the AppImage, update the path.
 
 ## Troubleshooting
 
@@ -148,8 +157,8 @@ That was the name up to version 0.3.6. The steps are the same as when [moving fr
 - **AI cleanup fails:** check the selected provider's key, model availability and API limits. A Soniox key does not replace an OpenAI/Mistral key.
 - **Hotkey does nothing:** choose another combination not reserved by the system or another app.
 - **Mac asks about the keychain after an update:** for `local-sonix Safe Storage`, enter your Mac account password and choose "Always Allow". The app waits for your answer and cannot read your saved API keys without it.
-- **Mac cannot paste:** allow Airsay in system **Privacy & Security → Accessibility**. Also check **Microphone** permission for recording. Manual clipboard paste remains available.
-- **Whisper is not ready:** on Windows and Linux, check both runtime and selected-model downloads. Loading a large model for the first time can take longer; see diagnostics in Settings.
+- **Mac cannot paste:** allow Airsay Desktop in system **Privacy & Security → Accessibility**. Also check **Microphone** permission for recording. Manual clipboard paste remains available.
+- **Whisper is not ready:** after updating from an older version, download the runtime again. On Windows and Linux, check both runtime and selected-model downloads. Loading a large model for the first time can take longer; see diagnostics in Settings.
 
 ## Security And Privacy
 
@@ -163,14 +172,14 @@ Each release includes a `SHA256SUMS-win.txt` (Windows) / `SHA256SUMS-mac.txt` (m
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash ".\Airsay-Portable-0.5.1-x64.exe" -Algorithm SHA256
+Get-FileHash ".\Airsay-Desktop-Portable-0.6.0-x64.exe" -Algorithm SHA256
 ```
 
 ```bash
 # macOS
-shasum -a 256 "Airsay-0.5.1-arm64.dmg"
+shasum -a 256 "Airsay-Desktop-0.6.0-arm64.dmg"
 # Linux
-sha256sum "Airsay-0.5.1-linux-amd64.deb"
+sha256sum "Airsay-Desktop-0.6.0-linux-amd64.deb"
 ```
 
 The result must match the corresponding line in `SHA256SUMS-win.txt` (Windows) / `SHA256SUMS-mac.txt` (macOS) / `SHA256SUMS-linux.txt` (Linux).
