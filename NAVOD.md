@@ -162,14 +162,14 @@ Ke každému vydání je v Releases přiložený `SHA256SUMS-win.txt` (Windows) 
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash ".\Airsay-Portable-0.5.0-x64.exe" -Algorithm SHA256
+Get-FileHash ".\Airsay-Portable-0.5.1-x64.exe" -Algorithm SHA256
 ```
 
 ```bash
 # macOS
-shasum -a 256 "Airsay-0.5.0-arm64.dmg"
+shasum -a 256 "Airsay-0.5.1-arm64.dmg"
 # Linux
-sha256sum "Airsay-0.5.0-linux-amd64.deb"
+sha256sum "Airsay-0.5.1-linux-amd64.deb"
 ```
 
 Hodnota musí sedět s příslušným řádkem v `SHA256SUMS-win.txt` (Windows) / `SHA256SUMS-mac.txt` (macOS) / `SHA256SUMS-linux.txt` (Linux).
