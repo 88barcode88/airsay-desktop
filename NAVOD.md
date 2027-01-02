@@ -154,7 +154,7 @@ Airsay Desktop je nové jméno počítačové aplikace. Ve verzích 0.5.0 a 0.5.
 - **Přepis se nespustí:** zkontroluj mikrofon, internet při cloudovém přepisu, uložení klíče, jeho platnost a kredit. U Sonioxu musí souhlasit region projektu, klíče i aplikace.
 - **Přepis přes Soniox přestal fungovat po 15. lednu 2027:** máš verzi 0.4.0 nebo starší. Nainstaluj nejnovější verzi z [Releases](https://github.com/88barcode88/airsay-desktop/releases/latest). Klíč ani nastavení měnit nemusíš.
 - **EU klíč nefunguje:** ověř potvrzenou aktivaci od podpory a klíč z EU projektu. Pokud požaduješ EU, nepřepínej kvůli chybě na globální region.
-- **AI úprava nefunguje:** zkontroluj klíč právě vybraného poskytovatele, dostupnost modelu a limity jeho API. Soniox klíč nenahrazuje OpenAI/Mistral klíč.
+- **AI úprava nefunguje:** pokud používáš OpenAI ve verzi 0.6.0 nebo starší, nejdřív aktualizuj, její výchozí model 14. ledna 2027 končí. Jinak zkontroluj klíč právě vybraného poskytovatele, dostupnost modelu a limity jeho API. Soniox klíč nenahrazuje OpenAI/Mistral klíč.
 - **Zkratka nereaguje:** nastav jinou kombinaci, kterou nepoužívá systém nebo jiná aplikace.
 - **Mac se po aktualizaci ptá na klíčenku:** u položky `local-sonix Safe Storage` zadej heslo ke svému účtu na Macu a zvol "Vždy povolit". Aplikace na odpověď čeká a bez povolení nepřečte uložené API klíče.
 - **Mac nevkládá text:** povol Airsay Desktop v systémovém nastavení **Soukromí a zabezpečení → Zpřístupnění**. Pro nahrávání zkontroluj také **Mikrofon**. Text můžeš vložit ručně ze schránky.
@@ -172,14 +172,14 @@ Ke každému vydání je v Releases přiložený `SHA256SUMS-win.txt` (Windows) 
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash ".\Airsay-Desktop-Portable-0.6.0-x64.exe" -Algorithm SHA256
+Get-FileHash ".\Airsay-Desktop-Portable-0.6.1-x64.exe" -Algorithm SHA256
 ```
 
 ```bash
 # macOS
-shasum -a 256 "Airsay-Desktop-0.6.0-arm64.dmg"
+shasum -a 256 "Airsay-Desktop-0.6.1-arm64.dmg"
 # Linux
-sha256sum "Airsay-Desktop-0.6.0-linux-amd64.deb"
+sha256sum "Airsay-Desktop-0.6.1-linux-amd64.deb"
 ```
 
 Hodnota musí sedět s příslušným řádkem v `SHA256SUMS-win.txt` (Windows) / `SHA256SUMS-mac.txt` (macOS) / `SHA256SUMS-linux.txt` (Linux).

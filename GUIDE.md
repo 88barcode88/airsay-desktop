@@ -154,7 +154,7 @@ Airsay Desktop is the new name of the computer app. It was called Airsay in vers
 - **Transcription will not start:** check microphone access, internet for cloud processing, the saved key, its validity and credit. Soniox project, key and app region must match.
 - **Soniox transcription stopped after January 15, 2027:** you have version 0.4.0 or older. Install the latest version from [Releases](https://github.com/88barcode88/airsay-desktop/releases/latest). You do not need to change your key or settings.
 - **EU key fails:** confirm support enabled regional access and that the key belongs to an EU project. If EU processing is required, do not switch to the global region as a workaround.
-- **AI cleanup fails:** check the selected provider's key, model availability and API limits. A Soniox key does not replace an OpenAI/Mistral key.
+- **AI cleanup fails:** if you use OpenAI in version 0.6.0 or older, update first, because its default model shuts down on January 14, 2027. Otherwise check the selected provider's key, model availability and API limits. A Soniox key does not replace an OpenAI/Mistral key.
 - **Hotkey does nothing:** choose another combination not reserved by the system or another app.
 - **Mac asks about the keychain after an update:** for `local-sonix Safe Storage`, enter your Mac account password and choose "Always Allow". The app waits for your answer and cannot read your saved API keys without it.
 - **Mac cannot paste:** allow Airsay Desktop in system **Privacy & Security → Accessibility**. Also check **Microphone** permission for recording. Manual clipboard paste remains available.
@@ -172,14 +172,14 @@ Each release includes a `SHA256SUMS-win.txt` (Windows) / `SHA256SUMS-mac.txt` (m
 
 ```powershell
 # Windows (PowerShell)
-Get-FileHash ".\Airsay-Desktop-Portable-0.6.0-x64.exe" -Algorithm SHA256
+Get-FileHash ".\Airsay-Desktop-Portable-0.6.1-x64.exe" -Algorithm SHA256
 ```
 
 ```bash
 # macOS
-shasum -a 256 "Airsay-Desktop-0.6.0-arm64.dmg"
+shasum -a 256 "Airsay-Desktop-0.6.1-arm64.dmg"
 # Linux
-sha256sum "Airsay-Desktop-0.6.0-linux-amd64.deb"
+sha256sum "Airsay-Desktop-0.6.1-linux-amd64.deb"
 ```
 
 The result must match the corresponding line in `SHA256SUMS-win.txt` (Windows) / `SHA256SUMS-mac.txt` (macOS) / `SHA256SUMS-linux.txt` (Linux).
